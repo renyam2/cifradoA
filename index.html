@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cifrado Híbrido - Práctica</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 40px; background-color: #f4f4f9; }
+        .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        textarea { width: 100%; padding: 10px; margin-top: 10px; border: 1px solid #ccc; border-radius: 4px; resize: vertical; }
+        button { background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; margin-top: 10px; width: 100%; font-size: 16px; }
+        button:hover { background-color: #0056b3; }
+        h2 { color: #333; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>🔒 Cifrado Híbrido</h2>
+        <p>Escribe el mensaje que deseas enviar de forma segura al servidor:</p>
+        
+        <textarea id="message" rows="5" placeholder="Ej: Esta es una credencial crítica..."></textarea>
+        
+        <button onclick="sendSecureMessage()">Enviar Mensaje Cifrado</button>
+    </div>
+
+    <script src="frontend.js"></script>
+
+</body>
+</html>
